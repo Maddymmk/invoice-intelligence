@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+.env
+*.pem
+*.key
+~/.oci/
+pdf_images/
+temp_*.pdf
+combined_invoice_*.json
+*.pdf
+!samples/*.pdf
