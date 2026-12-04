@@ -1,0 +1,32 @@
+[
+  {
+    "page": 1,
+    "extracted": {
+      "InvoiceHeader": {
+        "InvoiceNumber": "INV-204517",
+        "AccountNumber": "AC-88213",
+        "InvoiceDate": "2026-03-31",
+        "AmountDue": "659.23",
+        "Customer": {"Name": "Northwind Clinics Pty Ltd", "Address": "12 Harbour St, Sydney NSW 2000"},
+        "Supplier": {"Name": "Contoso Office Equipment", "TaxId": "51 824 753 556", "Address": "88 King St, Melbourne VIC 3000"}
+      },
+      "LineItems": [
+        {
+          "Model": "MFP-C3500",
+          "SerialNumber": "SN7741290",
+          "Description": "Colour multifunction printer lease",
+          "Location": "Level 2 Reception",
+          "CustomerReferenceNumber": "PO-5521",
+          "Charges": [
+            {"ChargeType": "Monthly lease", "Period": "2026-03", "Amount": "320.00"}
+          ],
+          "MeterReadings": [
+            {"MeterNumber": "M1", "Description": "Mono prints", "Start": "48210", "Finish": "51350", "TotalVolume": "3140", "ActualRate": "0.015", "ChargeAmount": "47.10"},
+            {"MeterNumber": "M2", "Description": "Colour prints", "Start": "12004", "Finish": "13552", "TotalVolume": "1548", "ActualRate": "0.150", "ChargeAmount": "232.20"}
+          ]
+        }
+      ],
+      "Totals": {"Subtotal": "599.30", "Tax": "59.93", "TotalAmountDue": "659.23"}
+    }
+  }
+]
